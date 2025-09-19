@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "modern",
+      "description": "Modern Style",
+      "imageUrl": "https://picsum.photos/seed/modern/600/400",
+      "imageHint": "living room"
+    },
+    {
+      "id": "bohemian",
+      "description": "Bohemian Style",
+      "imageUrl": "https://picsum.photos/seed/bohemian/600/400",
+      "imageHint": "bedroom decor"
+    },
+    {
+      "id": "minimalist",
+      "description": "Minimalist Style",
+      "imageUrl": "https://picsum.photos/seed/minimalist/600/400",
+      "imageHint": "white room"
+    },
+    {
+      "id": "industrial",
+      "description": "Industrial Style",
+      "imageUrl": "https://picsum.photos/seed/industrial/600/400",
+      "imageHint": "loft apartment"
+    },
+    {
+      "id": "classic",
+      "description": "Classic Style",
+      "imageUrl": "https://picsum.photos/seed/classic/600/400",
+      "imageHint": "elegant interior"
+    },
+    {
+      "id": "farmhouse",
+      "description": "Farmhouse Style",
+      "imageUrl": "https://picsum.photos/seed/farmhouse/600/400",
+      "imageHint": "cozy kitchen"
+    }
+  ]
 }
